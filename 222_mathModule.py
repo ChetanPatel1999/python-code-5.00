@@ -21,12 +21,31 @@
 # print("power = ",pow(4,3))
 
 
-from math import factorial as f , sqrt  as s, pow as p
-print("factorial = ",f(4))
-print("square root = ",s(36))
-print("power = ",p(4,3))
+# from math import factorial as f , sqrt  as s, pow as p
+# print("factorial = ",f(4))
+# print("square root = ",s(36))
+# print("power = ",p(4,3))
 
 
-import calculator
+# import calculator
 
-calculator.add(4,8)
+# calculator.add(4,8)
+
+
+import math
+# res= math.pow(6,3)
+# print(res)
+
+# print(math.sqrt(49))
+
+# print(math.factorial(4))
+
+# print(math.ceil(5.6))
+# print(math.floor(5.9))
+
+# a=int(input("enter a : "))
+# b=int(input("enter b : "))
+# c=a-b
+# print(math.fabs(c))
+
+# print(math.gcd(75,25))
