@@ -1,7 +1,12 @@
 #copy image one folder another folder
-file = open(r"C:\Users\PC\Desktop\rimzim\cat.jpg","rb")
-data=file.read()
-file.close()
+try:
+  file = open(r"C:\Users\PC\Desktop\rimzim\cat.jpg","rb")
+except FileNotFoundError as e:
+  print(e)  
+else:
+   data=file.read()
+finally:
+    file.close()
 
 
 
